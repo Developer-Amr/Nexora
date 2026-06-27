@@ -1,6 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
+import { HashRouter } from 'react-router-dom';
 import App from './App.jsx';
 import './styles/style.css';
 
@@ -10,7 +10,7 @@ import './styles/style.css';
 // In Vite dev mode, StrictMode runs effects twice and can leave the exam
 // page stuck on the loading spinner after fullscreen is accepted.
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter>
+  <HashRouter>
     <App />
-  </BrowserRouter>,
+  </HashRouter>,
 );
